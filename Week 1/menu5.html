@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="tugas1.css">
+    <style>
+        h2 {
+            font-family: "Arial Narrow";
+            font-size: 18pt;
+            color: #0461af;
+            margin-bottom: 15px;
+        }
+
+        .form-pendaftaran {
+            width: 420px;
+            background-color: #f2f8ff;
+            border: 2px solid #0461af;
+            padding: 25px 30px;
+            box-shadow: 5px 5px 10px gray;
+        }
+
+        .form-pendaftaran table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .form-pendaftaran td {
+            padding: 6px 4px;
+            background-color: transparent;
+            border: none;
+            box-shadow: none;
+            text-align: left;
+        }
+
+        .form-pendaftaran td:first-child {
+            width: 140px;
+            font-weight: bold;
+            font-family: "Arial Narrow";
+            font-size: 10pt;
+        }
+
+        .form-pendaftaran input[type="text"],
+        .form-pendaftaran input[type="email"],
+        .form-pendaftaran input[type="date"],
+        .form-pendaftaran input[type="number"],
+        .form-pendaftaran select,
+        .form-pendaftaran textarea {
+            width: 100%;
+            padding: 5px;
+            font-family: "Arial Narrow";
+            font-size: 10pt;
+            font-weight: bold;
+            border: 1px solid #0461af;
+            background-color: white;
+            box-sizing: border-box;
+        }
+
+        .form-pendaftaran textarea {
+            resize: vertical;
+            height: 70px;
+        }
+
+        .form-pendaftaran input[type="radio"] {
+            margin-right: 5px;
+        }
+
+        .radio-group label {
+            margin-right: 15px;
+            font-family: "Arial Narrow";
+            font-size: 10pt;
+            font-weight: bold;
+        }
+
+        .btn-submit {
+            margin-top: 15px;
+            width: 100%;
+            padding: 8px;
+            background-color: #0461af;
+            color: white;
+            font-family: "Arial Narrow";
+            font-size: 11pt;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            letter-spacing: 1px;
+        }
+
+        .btn-submit:hover {
+            background-color: #023d73;
+        }
+
+        .btn-reset {
+            margin-top: 8px;
+            width: 100%;
+            padding: 8px;
+            background-color: gray;
+            color: white;
+            font-family: "Arial Narrow";
+            font-size: 11pt;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            letter-spacing: 1px;
+        }
+
+        .btn-reset:hover {
+            background-color: #444;
+        }
+
+        .logo-juve {
+            display: block;
+            margin: 0 auto 15px auto;
+            width: 70px;
+        }
+
+        .form-title {
+            text-align: center;
+            font-family: "Arial Narrow";
+            font-size: 14pt;
+            font-weight: bold;
+            color: #0461af;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .form-subtitle {
+            text-align: center;
+            font-family: "Arial Narrow";
+            font-size: 9pt;
+            color: gray;
+            margin-bottom: 18px;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid #0461af;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="content">
+    <h2>Form Pendaftaran Manager</h2>
+
+    <div class="form-pendaftaran">
+        <div class="form-title">⚫⚪ JUVENTUS FC ⚪⚫</div>
+        <div class="form-subtitle">Formulir Pendaftaran Calon Manager</div>
+        <hr class="divider">
+
+        <form>
+            <table>
+                <tr>
+                    <td>Nama Lengkap</td>
+                    <td><input type="text" name="nama" placeholder="Masukkan nama lengkap"></td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td><input type="email" name="email" placeholder="contoh@email.com"></td>
+                </tr>
+                <tr>
+                    <td>Tanggal Lahir</td>
+                    <td><input type="date" name="tgl_lahir"></td>
+                </tr>
+                <tr>
+                    <td>Kebangsaan</td>
+                    <td>
+                        <select name="kebangsaan">
+                            <option value="">-- Pilih Kebangsaan --</option>
+                            <option>Italia</option>
+                            <option>Spanyol</option>
+                            <option>Inggris</option>
+                            <option>Jerman</option>
+                            <option>Prancis</option>
+                            <option>Argentina</option>
+                            <option>Brasil</option>
+                            <option>Lainnya</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Pengalaman (thn)</td>
+                    <td><input type="number" name="pengalaman" placeholder="Contoh: 10" min="0"></td>
+                </tr>
+                <tr>
+                    <td>Lisensi Kepelatihan</td>
+                    <td>
+                        <select name="lisensi">
+                            <option value="">-- Pilih Lisensi --</option>
+                            <option>UEFA Pro License</option>
+                            <option>UEFA A License</option>
+                            <option>UEFA B License</option>
+                            <option>FIFA Coaching License</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td class="radio-group">
+                        <label><input type="radio" name="gender" value="L"> Laki-laki</label>
+                        <label><input type="radio" name="gender" value="P"> Perempuan</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Formasi Favorit</td>
+                    <td>
+                        <select name="formasi">
+                            <option value="">-- Pilih Formasi --</option>
+                            <option>4-3-3</option>
+                            <option>4-4-2</option>
+                            <option>3-5-2</option>
+                            <option>4-2-3-1</option>
+                            <option>5-3-2</option>
+                            <option>3-4-3</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Motivasi</td>
+                    <td><textarea name="motivasi" placeholder="Tuliskan motivasi Anda menjadi manager Juventus..."></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <button type="submit" class="btn-submit">DAFTAR SEKARANG</button>
+                        <button type="reset" class="btn-reset">RESET FORM</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

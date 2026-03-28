@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul 2 Javascript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Form Pemesanan barang</h1>
+    </header>
+
+    <main>
+        <table>
+            <tr>
+                <td class="label">Kode Barang</td>
+                <td><input type="text" id="KodeBarang"></td>
+                <td><button type="button" id="Tebak">Tebak</button></td>
+            </tr>
+
+            <tr>
+                <td class="label">Nama Barang</td>
+                <td><input type="text" id="NamaBarang"></td>
+            </tr>
+
+            <tr>
+                <td class="label">Harga Barang</td>
+                <td><input type="text" id="HargaBarang"></td>
+            </tr>
+
+            <tr>
+                <td class="label">Jumlah Barang</td>
+                <td><input type="number" id="JumlahBarang" value=1></td>
+                <td><button type="button" id="Hitung">Hitung</button></td>
+            </tr>
+
+            <tr>
+                <td class="label">Total Harga</td>
+                <td><input type="text" id="TotalHarga" readonly></td>
+            </tr>
+
+            <tr>
+                <td class="label">Diskon</td>
+                <td><input type="text" id="Diskon" readonly></td>
+            </tr>
+
+            <tr>
+                <td class="label">Total Bayar</td>
+                <td><input type="text" id="TotalBayar" readonly></td>
+            </tr>
+        </table>
+
+        <button type="button" id="Cetak">Cetak</button>
+
+        <script type="module" src="script.js"></script>
+
+
+    </main>
+</body>
+</html>

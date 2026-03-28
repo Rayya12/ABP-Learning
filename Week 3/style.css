@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+
+.header {
+    background-color: blue;
+    display: flex;
+    width: 100%;
+    height: auto;
+    padding: 10px 0px;
+    color: white;
+}
+
+.header h1 {
+    margin : 0 auto;
+}
+
+.formnya {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding : 20px 0px;
+    background-color: yellow;
+    flex:1;
+    align-items: center;
+}
+
+
+.formnya table tr td {
+    padding: 2px 5px;
+}
+
+.formnya table tr td button {
+    padding: 2px 4px;
+    border-radius: 10px;
+    
+}
+
+.formnya table tr td button:hover {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+
+.cetak{
+    padding: 2px 4px;
+    margin-top: 10px;
+    margin-left: 8px;
+    border-radius: 10px;
+}
+
+.cetak:hover {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+

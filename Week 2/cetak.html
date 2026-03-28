@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cetak Page</title>
+</head>
+<body>
+
+    <h1>Struk Pembelian</h1>
+    <p>Nama Barang: <span id="nama"></span></p>
+    <p>Harga Barang: <span id="harga"></span></p>
+    <p>Jumlah Barang: <span id="jumlah"></span></p>
+    <p>Total Harga: <span id="total"></span></p>
+    <p>Diskon: <span id="diskon"></span></p>
+    <p>Total Bayar: <span id="bayar"></span></p>
+
+    <script>
+        const data = JSON.parse(localStorage.getItem("dataPembelian"));
+        document.getElementById("nama").textContent = data["Nama Barang"];
+        document.getElementById("harga").textContent = data["Harga Barang"];
+        document.getElementById("jumlah").textContent = data["Jumlah Barang"];
+        document.getElementById("total").textContent = data["Total Harga"];
+        document.getElementById("diskon").textContent = data["Diskon"];
+        document.getElementById("bayar").textContent = data["Total Bayar"];
+    </script>
+
+    <a href="main.html">Kembali ke Halaman Utama</a>
+</body>
+</html>
